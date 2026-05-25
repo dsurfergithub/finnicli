@@ -1,0 +1,96 @@
+.actions { display: flex; justify-content: flex-end; }
+
+.list { display: flex; flex-direction: column; gap: 8px; }
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  min-height: 0;
+  width: 100%;
+  text-align: left;
+  transition: all var(--transition-fast);
+}
+.row:hover { background: var(--surface-elevated); border-color: var(--border-strong); }
+
+.iconWrap {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.info { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+
+.nameRow { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+
+.name {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mod {
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--warning);
+  background: var(--warning-soft);
+  padding: 2px 5px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+}
+
+.amounts { font-family: var(--font-mono); font-size: 13px; color: var(--text); }
+.over { color: var(--danger); font-weight: 600; }
+.tope { color: var(--muted); }
+
+.track { height: 4px; border-radius: 2px; background: var(--surface-elevated); overflow: hidden; }
+
+.fill { height: 100%; border-radius: 2px; transition: width 0.4s ease; }
+.fillOver { background: var(--danger) !important; }
+
+/* Editor */
+.editorForm { display: flex; flex-direction: column; gap: 16px; }
+
+.scopeToggle {
+  display: flex;
+  gap: 4px;
+  background: var(--surface-elevated);
+  border-radius: var(--radius-md);
+  padding: 4px;
+}
+
+.scopeBtn {
+  flex: 1;
+  height: 36px;
+  min-height: 36px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  transition: all var(--transition-fast);
+}
+.scopeBtn:disabled { opacity: 0.4; cursor: not-allowed; }
+.scopeActive { background: var(--accent-soft); color: var(--accent); }
+
+.topeInput {
+  width: 100%;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 28px;
+  text-align: center;
+}

@@ -1,0 +1,119 @@
+.list { display: flex; flex-direction: column; gap: 10px; }
+
+.empty {
+  text-align: center;
+  color: var(--dim);
+  padding: 32px;
+  font-size: 14px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  min-height: 0;
+  transition: background var(--transition-fast), border-color var(--transition-fast);
+  text-align: left;
+}
+.row:hover { background: var(--surface-elevated); border-color: var(--border-strong); }
+
+.iconWrap {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.nameRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.amount {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.track {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--surface-elevated);
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+.pct {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+  flex-shrink: 0;
+  width: 32px;
+  text-align: right;
+}
+
+/* Donut */
+.donutWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.slice { cursor: pointer; transition: opacity var(--transition-fast); }
+.slice:hover { opacity: 1 !important; filter: brightness(1.1); }
+
+.donutLegend { width: 100%; display: flex; flex-direction: column; gap: 6px; }
+
+.legendRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  min-height: 0;
+  transition: background var(--transition-fast);
+}
+.legendRow:hover { background: var(--surface-elevated); }
+
+.dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+
+.legendName { flex: 1; font-size: 13px; color: var(--text); text-align: left; }
+
+.legendPct { font-family: var(--font-mono); font-size: 13px; color: var(--muted); }

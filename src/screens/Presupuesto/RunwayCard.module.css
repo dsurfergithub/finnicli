@@ -1,0 +1,25 @@
+.card {
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  border: 1px solid;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ok { background: var(--success-soft); border-color: rgba(74, 222, 128, 0.3); }
+.warn { background: var(--warning-soft); border-color: rgba(251, 191, 36, 0.3); }
+.danger { background: var(--danger-soft); border-color: rgba(255, 84, 120, 0.3); }
+
+.row { display: flex; justify-content: space-between; align-items: flex-start; }
+
+.right { text-align: right; }
+
+.label { font-size: 11px; font-weight: 500; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin: 0; }
+
+.saldo { font-family: var(--font-mono); font-size: 24px; font-weight: 500; color: var(--text); margin: 4px 0 0; }
+
+.daily { font-family: var(--font-mono); font-size: 14px; color: var(--muted); margin: 4px 0 0; }
+
+.runway { font-size: 13px; color: var(--text); margin: 0; line-height: 1.5; }
+.runway strong { color: var(--text); font-weight: 600; }

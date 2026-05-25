@@ -1,0 +1,85 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity var(--transition-fast), transform var(--transition-fast), background var(--transition-fast);
+  white-space: nowrap;
+  user-select: none;
+  -webkit-user-select: none;
+  border: none;
+  outline: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn:active:not(:disabled) { transform: scale(0.97); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* Sizes */
+.sm { height: 36px; padding: 0 14px; font-size: 13px; border-radius: var(--radius-sm); }
+.md { height: 44px; padding: 0 20px; font-size: 15px; }
+.lg { height: 52px; padding: 0 28px; font-size: 16px; border-radius: var(--radius-lg); }
+
+/* Variants */
+.primary {
+  background: linear-gradient(135deg, var(--accent-strong), var(--accent));
+  color: #fff;
+  box-shadow: 0 4px 16px var(--accent-glow);
+}
+.primary:hover:not(:disabled) { opacity: 0.9; }
+
+.secondary {
+  background: var(--surface-elevated);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+.secondary:hover:not(:disabled) { background: var(--border); }
+
+.ghost {
+  background: transparent;
+  color: var(--muted);
+}
+.ghost:hover:not(:disabled) { color: var(--text); background: var(--accent-soft); }
+
+.danger {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid rgba(255, 84, 120, 0.3);
+}
+.danger:hover:not(:disabled) { background: rgba(255, 84, 120, 0.2); }
+
+.accent {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(183, 148, 255, 0.3);
+}
+.accent:hover:not(:disabled) { background: rgba(183, 148, 255, 0.15); }
+
+.fullWidth { width: 100%; }
+
+/* Icon */
+.icon {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* Spinner */
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.loading .icon { display: none; }

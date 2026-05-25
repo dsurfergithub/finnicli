@@ -1,0 +1,45 @@
+.form { display: flex; flex-direction: column; gap: 16px; }
+
+.tipoToggle {
+  display: flex;
+  gap: 8px;
+  background: var(--surface-elevated);
+  border-radius: var(--radius-md);
+  padding: 4px;
+}
+
+.tipoBtn {
+  flex: 1;
+  height: 40px;
+  min-height: 40px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  border: 1px solid transparent;
+  transition: all var(--transition-fast);
+}
+
+.tipoBtnActive { font-weight: 600; }
+
+.field { display: flex; flex-direction: column; gap: 6px; }
+
+.label { font-size: 12px; font-weight: 500; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  color: var(--text);
+  font-size: 16px;
+}
+
+.textarea { resize: none; min-height: 60px; }
+
+.actions {
+  display: flex;
+  gap: 10px;
+  padding-top: 8px;
+}

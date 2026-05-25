@@ -1,0 +1,27 @@
+.list { display: flex; flex-direction: column; gap: 6px; }
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  min-height: 0;
+  text-align: left;
+  transition: all var(--transition-fast);
+}
+.item:hover { border-color: var(--border-strong); background: var(--border); }
+
+.icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nombre { font-size: 14px; font-weight: 500; color: var(--text); }

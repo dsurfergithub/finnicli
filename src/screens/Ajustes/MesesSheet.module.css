@@ -1,0 +1,91 @@
+.container { display: flex; flex-direction: column; gap: 16px; }
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--surface-elevated);
+  border-radius: var(--radius-md);
+  padding: 4px;
+}
+
+.tab {
+  flex: 1;
+  height: 36px;
+  min-height: 36px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  transition: all var(--transition-fast);
+}
+.tabActive { background: var(--accent-soft); color: var(--accent); }
+
+.list { display: flex; flex-direction: column; gap: 8px; }
+
+.mesItem {
+  padding: 14px 16px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  min-height: 0;
+  width: 100%;
+  text-align: left;
+  transition: all var(--transition-fast);
+}
+.mesItem:hover { border-color: var(--border-strong); }
+
+.mesHeader { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+
+.mesNombre {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  text-transform: capitalize;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--warning);
+  background: var(--warning-soft);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.mesRango { font-size: 12px; color: var(--muted); font-family: var(--font-mono); }
+
+/* Nóminas */
+.nominaItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.nominaConcepto { font-size: 13px; font-weight: 500; color: var(--text); margin: 0; }
+.nominaFecha { font-size: 11px; color: var(--muted); margin: 2px 0 0; font-family: var(--font-mono); }
+.nominaImporte { font-family: var(--font-mono); font-size: 14px; font-weight: 500; color: var(--success); }
+
+.empty { font-size: 14px; color: var(--dim); text-align: center; padding: 20px; }
+
+/* Edit form */
+.mesForm { display: flex; flex-direction: column; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.label { font-size: 12px; font-weight: 500; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  color: var(--text);
+  font-size: 16px;
+}
+.mesActions { display: flex; gap: 8px; justify-content: flex-end; padding-top: 4px; }

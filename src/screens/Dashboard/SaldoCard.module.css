@@ -1,0 +1,73 @@
+.card {
+  background: linear-gradient(135deg, var(--surface-elevated), var(--surface));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 500;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.saldo {
+  font-family: var(--font-mono);
+  font-size: 38px;
+  font-weight: 500;
+  color: var(--text);
+  margin: 0;
+  letter-spacing: -1px;
+}
+
+.negativo { color: var(--danger); }
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.stat {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.statVal {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.ingreso { color: var(--success); }
+.gasto { color: var(--danger); }
+
+.iconIngreso { color: var(--success); flex-shrink: 0; }
+.iconGasto { color: var(--danger); flex-shrink: 0; }
+
+.divider {
+  width: 1px;
+  height: 32px;
+  background: var(--border);
+  flex-shrink: 0;
+}
